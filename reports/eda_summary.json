@@ -1,0 +1,19 @@
+{
+  "training_shape": [
+    175341,
+    45
+  ],
+  "testing_shape": [
+    82332,
+    45
+  ],
+  "training_missing_cells": 0,
+  "testing_missing_cells": 0,
+  "training_duplicate_rows": 0,
+  "testing_duplicate_rows": 0,
+  "target_column": "label",
+  "processed_files": [
+    "data\\processed\\UNSW_NB15_training_validated.csv",
+    "data\\processed\\UNSW_NB15_testing_validated.csv"
+  ]
+}
